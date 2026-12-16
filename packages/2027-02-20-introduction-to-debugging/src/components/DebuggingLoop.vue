@@ -1,13 +1,6 @@
 <script setup lang="ts">
 import { useSlideContext } from "@slidev/client";
 
-const props = defineProps<{
-	/** Names of steps to highlight, if not all of them. */
-	current?: string[];
-	/** Whether to show steps one click at a time. */
-	stepped?: boolean;
-}>();
-
 const { $clicks } = useSlideContext();
 
 const steps = [
@@ -17,10 +10,6 @@ const steps = [
 	{ description: "Change one thing", name: "Fix" },
 	{ description: "Reproduce again: is it gone?", name: "Verify" },
 ];
-
-function isHighlighted(name: string) {
-	return !props.current || props.current.includes(name);
-}
 </script>
 
 <template>
@@ -28,10 +17,7 @@ function isHighlighted(name: string) {
 		<li
 			v-for="(step, index) in steps"
 			:key="step.name"
-			:class="{
-				highlighted: isHighlighted(step.name),
-				upcoming: stepped && $clicks <= index,
-			}"
+			:class="{ upcoming: $clicks <= index }"
 		>
 			<span class="loop-number">{{ index + 1 }}</span>
 			<strong>{{ step.name }}</strong>
@@ -52,9 +38,8 @@ function isHighlighted(name: string) {
 
 .loop li {
 	background: var(--jg-card-bg);
-	border: 1px solid var(--jg-card-border);
+	border: 1px solid var(--jg-squiggle);
 	border-radius: var(--jg-card-radius);
-	color: var(--jg-fg-muted);
 	display: flex;
 	flex-direction: column;
 	gap: 0.4rem;
@@ -69,13 +54,14 @@ function isHighlighted(name: string) {
 }
 
 .loop-number {
+	color: var(--jg-squiggle);
 	font-size: var(--jg-size-large);
 	font-weight: var(--jg-weight-bold);
 	line-height: 1.2;
 }
 
 .slidev-layout .loop strong {
-	color: inherit;
+	color: var(--jg-squiggle);
 	font-size: 1.4rem;
 	line-height: 1.2;
 }
@@ -83,15 +69,5 @@ function isHighlighted(name: string) {
 .loop-description {
 	font-size: var(--jg-size-small);
 	line-height: 1.3;
-}
-
-.loop li.highlighted {
-	border-color: var(--jg-squiggle);
-	color: var(--jg-fg);
-}
-
-.highlighted .loop-number,
-.slidev-layout .loop .highlighted strong {
-	color: var(--jg-squiggle);
 }
 </style>

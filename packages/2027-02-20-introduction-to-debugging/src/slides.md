@@ -239,6 +239,8 @@ layout: default
 
 <p class="big accent">github.com/JoshuaKGoldberg/<wbr />introduction-to-debugging</p>
 
+<p class="todo">TODO WILL CREATE REPO</p>
+
 <ol class="steps">
   <li>Clone it, or click <strong>Code</strong> > <strong>Download ZIP</strong> and unzip it</li>
   <li>Open the folder in your editor</li>
@@ -393,7 +395,7 @@ clicks: 5
 
 ## The Debugging Loop
 
-<DebuggingLoop stepped />
+<DebuggingLoop />
 
 <!--
 Whatever the bug is, the steps are about the same.
@@ -408,7 +410,7 @@ Whatever the bug is, the steps are about the same.
 
 [click] Verify: do what you did in step one again. Is the bug gone? If not, go around again.
 
-The three tools we'll look at today each help with different steps.
+Keep this loop in mind for everything we do today. You'll go around it in every lab.
 -->
 
 ---
@@ -482,18 +484,6 @@ layout: section
 
 <!--
 Part two: console log debugging. Probably the most used debugging tool in the world.
--->
-
----
-layout: default
----
-
-## Where It Helps
-
-<DebuggingLoop :current="['Narrow', 'Understand']" />
-
-<!--
-Logging helps you narrow down where things go wrong, and understand why. It's best for when the code runs fine, but gives you the wrong answer.
 -->
 
 ---
@@ -839,18 +829,6 @@ layout: section
 
 <!--
 Part three: error stacks. The big scary wall of red text.
--->
-
----
-layout: default
----
-
-## Where It Helps
-
-<DebuggingLoop :current="['Narrow']" />
-
-<!--
-Error stacks are really good at one step: narrowing. In our last lab we had to go hunting for the right line. An error stack hands it to you.
 -->
 
 ---
@@ -1286,18 +1264,6 @@ Links:
 layout: default
 ---
 
-## Where It Helps
-
-<DebuggingLoop :current="['Reproduce', 'Narrow', 'Verify']" />
-
-<!--
-Telemetry helps with the steps that logs and stacks can't. It tells you how to reproduce a bug that only happens to somebody else. And once you've shipped your fix, it tells you whether the bug is really gone.
--->
-
----
-layout: default
----
-
 ## What Your App Can Tell You
 
 <div class="cards signals">
@@ -1478,7 +1444,7 @@ layout: default
 <ol class="lab-steps">
   <li>Open <code>index.html</code> and click <strong>Check out</strong>. It works!</li>
   <li>Open <code>dashboard.html</code>. What's <strong>different</strong> about who it breaks for?</li>
-  <li>Use the latest event to reproduce the error yourself</li>
+  <li>Use what you found to reproduce the error yourself</li>
   <li>Fix it in <code>shop.js</code>, then verify</li>
 </ol>
 
@@ -1504,15 +1470,18 @@ layout: default
 
 <div class="happened">
   <p v-click="1">81% of visits are in English, but <strong>0% of the errors</strong> are.</p>
-  <p v-click="2">The latest customer's tip was <code>"1,50"</code>.</p>
-  <p v-click="3"><code>Number("1,50")</code> is <code>NaN</code>: "not a number".</p>
+  <p v-click="2">German writes 1.50 as <code>"1,50"</code>, and so does our shop…</p>
+  <p v-click="3">…but <code>Number("1,50")</code> is <code>NaN</code>: "not a number".</p>
 </div>
 
 <div v-click="4">
 
 ```diff
 - return Number(text);
-+ return Number(text.replace(",", "."));
++ const parts = new Intl.NumberFormat(language).formatToParts(1.5);
++ const decimal = parts.find((part) => part.type === "decimal").value;
++
++ return Number(text.replace(decimal, "."));
 ```
 
 </div>
@@ -1529,13 +1498,19 @@ What was different about these customers? (Let someone answer.)
 
 [click] Their language. Browsers and devices looked normal. But none of the errors were in English, and most of our visits are.
 
-[click] The latest event had the tip they typed: one comma five zero. Lots of languages use a comma where English uses a period.
+[click] The latest event had a tip of one comma five zero. Lots of languages use a comma where English uses a period. Our shop knows that! It uses JavaScript's built-in Intl to write the suggested tip the right way for each language.
 
-[click] JavaScript's Number doesn't know that, so it gives us NaN, "not a number". And anything plus NaN is NaN.
+[click] But then it reads the tip back with Number, which only understands periods. So we get NaN, "not a number". And anything plus NaN is NaN.
 
-[click] So we accept either one. This is good enough for small tips. For bigger numbers you'd want something smarter, like a number input, or a library.
+[click] Intl can write numbers for any language, but it can't read them back. What it can do is tell us which decimal separator a language uses. formatToParts splits a number into its pieces, we find the one called "decimal", and we swap it for the period that Number wants.
+
+(If somebody asks "why not just replace the comma?": it'd work for these languages, but it's a guess about how everybody writes numbers, and Intl already knows. If somebody asks about thousands: you'd remove the "group" separators the same way, or use a number input and its valueAsNumber.)
 
 You'd probably never have found this one by testing on your own laptop. And after you ship the fix, you'd go back to the dashboard and watch the errors stop.
+
+Links:
+
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat/formatToParts
 -->
 
 ---
@@ -1548,7 +1523,7 @@ layout: default
 
 <div class="recap">
   <strong>Use it when</strong>
-  <span>it's happening to somebody else</span>
+  <span>you want to know how production is doing</span>
   <strong>Look for what's different</strong>
   <span>compared to what's normal</span>
   <strong>Reproduce it</strong>
@@ -1558,7 +1533,7 @@ layout: default
 </div>
 
 <!--
-To recap: telemetry is for when it's happening to somebody else. Look for what's different, use it to reproduce the bug yourself, and then watch your fix after it ships.
+To recap: telemetry is how you see what production is doing. What's breaking, what's slow, and what's going just fine. When something does go wrong, look for what's different, use it to reproduce the bug yourself, and then watch your fix after it ships.
 -->
 
 ---
@@ -1578,13 +1553,13 @@ layout: default
 ## Which Tool When?
 
 <div class="recap which">
-  <span class="muted">What you see</span>
+  <span class="muted">When…</span>
   <span class="muted">Start with</span>
   <span>The answer is wrong</span>
   <strong>Console logs</strong>
   <span>It crashes</span>
   <strong>The error's stack</strong>
-  <span>It only breaks for other people</span>
+  <span>You want to see how production is doing</span>
   <strong>Telemetry</strong>
   <span>You have no idea</span>
   <strong>The duck 🦆</strong>
@@ -1593,14 +1568,14 @@ layout: default
 <style>
 .slidev-layout .which {
   font-size: var(--jg-size-subtitle);
-  grid-template-columns: 1.2fr 1fr;
+  grid-template-columns: 1.7fr 1fr;
 }
 </style>
 
 <!--
 So which one do you use?
 
-If the answer is wrong, start with logs. If it crashes, start with the stack. If it only breaks for other people, start with telemetry. And if you have no idea, talk to the duck.
+If the answer is wrong, start with logs. If it crashes, start with the stack. If you want to see how production is doing, look at your telemetry, and not only when somebody tells you it's broken. And if you have no idea, talk to the duck.
 
 In real life you'll use them together. Telemetry gets you the stack, the stack gets you to the right file, and a log shows you the bad value.
 -->
@@ -1655,6 +1630,7 @@ layout: default
   <div>
     <h3>Today</h3>
     <p><a href="https://github.com/JoshuaKGoldberg/introduction-to-debugging">github.com/<wbr />JoshuaKGoldberg/<wbr />introduction-to-debugging</a></p>
+    <p class="todo">TODO WILL CREATE REPO</p>
     <p><a href="https://joshuakgoldberg.com/speaking">joshuakgoldberg.com/<wbr />speaking</a></p>
   </div>
   <div>
