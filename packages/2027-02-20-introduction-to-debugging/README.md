@@ -1,6 +1,6 @@
 # Introduction to Debugging
 
-> **[Download the talk's PowerPoint slides here](https://github.com/JoshuaKGoldberg/talk-files/raw/main/2027-02-20-introduction-to-debugging.pptx)**
+> **[Download the talk's PowerPoint slides here](https://github.com/JoshuaKGoldberg/files/raw/main/2027-02-20-introduction-to-debugging.pptx)**
 
 Slides for Introduction to Debugging, a workshop given at:
 

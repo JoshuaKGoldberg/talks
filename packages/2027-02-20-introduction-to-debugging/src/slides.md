@@ -237,7 +237,7 @@ layout: default
 
 ## Get the Labs
 
-<p class="big accent">github.com/JoshuaKGoldberg/<wbr />workshop-introduction-to-debugging</p>
+<p class="big accent">github.com/JoshuaKGoldberg/<br />workshop-introduction-to-debugging</p>
 
 <ol class="steps">
   <li>Clone it, or click <strong>Code</strong> > <strong>Download ZIP</strong> and unzip it</li>
