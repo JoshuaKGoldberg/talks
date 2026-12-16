@@ -4,7 +4,7 @@
 
 Slides for Introduction to Debugging, a workshop given at:
 
-- [HackBeanpot 2027](https://hackbeanpot.com), Boston, USA: February 20, 2027 ([repo](https://github.com/JoshuaKGoldberg/introduction-to-debugging))
+- [HackBeanpot 2027](https://hackbeanpot.com), Boston, USA: February 20, 2027 ([repo](https://github.com/JoshuaKGoldberg/workshop-introduction-to-debugging))
 
 > These slides were written directly in Slidev.
 

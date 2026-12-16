@@ -237,9 +237,7 @@ layout: default
 
 ## Get the Labs
 
-<p class="big accent">github.com/JoshuaKGoldberg/<wbr />introduction-to-debugging</p>
-
-<p class="todo">TODO WILL CREATE REPO</p>
+<p class="big accent">github.com/JoshuaKGoldberg/<wbr />workshop-introduction-to-debugging</p>
 
 <ol class="steps">
   <li>Clone it, or click <strong>Code</strong> > <strong>Download ZIP</strong> and unzip it</li>
@@ -266,7 +264,7 @@ The labs are in JavaScript, because every laptop here already runs it. If you us
 
 Links:
 
-- https://github.com/JoshuaKGoldberg/introduction-to-debugging
+- https://github.com/JoshuaKGoldberg/workshop-introduction-to-debugging
 -->
 
 ---
@@ -1629,8 +1627,7 @@ layout: default
 <div class="cards links">
   <div>
     <h3>Today</h3>
-    <p><a href="https://github.com/JoshuaKGoldberg/introduction-to-debugging">github.com/<wbr />JoshuaKGoldberg/<wbr />introduction-to-debugging</a></p>
-    <p class="todo">TODO WILL CREATE REPO</p>
+    <p><a href="https://github.com/JoshuaKGoldberg/workshop-introduction-to-debugging">github.com/<wbr />JoshuaKGoldberg/<wbr />workshop-introduction-to-debugging</a></p>
     <p><a href="https://joshuakgoldberg.com/speaking">joshuakgoldberg.com/<wbr />speaking</a></p>
   </div>
   <div>

@@ -256,14 +256,3 @@
 .slidev-layout.default .waterfall + .big {
 	margin-top: 1.5rem;
 }
-
-.slidev-layout .todo {
-	background: #ffd60a;
-	border-radius: 4px;
-	color: #08080c;
-	font-size: 1rem;
-	font-weight: var(--jg-weight-bold);
-	line-height: 1.2;
-	padding: 0.3rem 0.6rem;
-	width: fit-content;
-}
