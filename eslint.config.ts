@@ -24,6 +24,7 @@ export default defineConfig(
 			"packages/*/src",
 			// Decks written in Slidev, rather than converted from PowerPoint, are linted.
 			"!packages/2026-11-17-make-ai-write-better-code/src",
+			"!packages/2027-02-20-introduction-to-debugging/src",
 			"packages/*/src/slides.md",
 			"packages/*/src/node_modules",
 			"pnpm-lock.yaml",

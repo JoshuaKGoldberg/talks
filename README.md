@@ -20,6 +20,7 @@ Most were converted from their original PowerPoint files, so they may look a lit
 
 | Talk                                                                                                                                                                                  | Given at                                             |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| [Introduction to Debugging](./packages/2027-02-20-introduction-to-debugging)                                                                                                          | HackBeanpot 2027 (February 20, 2027)                 |
 | [Make AI Write Better Code](./packages/2026-11-17-make-ai-write-better-code)                                                                                                          | React Summit US 2026 (November 17, 2026)             |
 | [What's New in TypeScript 6.0](./packages/2026-05-21-what-s-new-in-typescript-6-0)                                                                                                    | Boston TS Club (May 21, 2026)                        |
 | [How to Learn to Love the Linter](./packages/2026-03-28-how-to-learn-to-love-the-linter)                                                                                              | Boston Code Camp 40 (March 28, 2026)                 |

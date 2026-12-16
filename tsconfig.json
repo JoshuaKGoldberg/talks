@@ -17,6 +17,9 @@
 		"packages/*/*.config.ts",
 		"packages/2026-11-17-make-ai-write-better-code/src/setup",
 		"packages/2026-11-17-make-ai-write-better-code/src/styles",
-		"packages/2026-11-17-make-ai-write-better-code/test"
+		"packages/2026-11-17-make-ai-write-better-code/test",
+		"packages/2027-02-20-introduction-to-debugging/src/setup",
+		"packages/2027-02-20-introduction-to-debugging/src/styles",
+		"packages/2027-02-20-introduction-to-debugging/test"
 	]
 }
