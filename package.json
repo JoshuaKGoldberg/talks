@@ -32,7 +32,7 @@
 		"@eslint-community/eslint-plugin-eslint-comments": "4.8.1",
 		"@eslint/js": "10.0.1",
 		"@eslint/markdown": "9.0.0",
-		"@slidev/cli": "53.3.0",
+		"@slidev/cli": "53.4.0",
 		"@slidev/client": "53.3.1",
 		"@slidev/parser": "53.3.1",
 		"@slidev/types": "53.3.1",
