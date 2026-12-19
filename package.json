@@ -34,7 +34,7 @@
 		"@eslint/markdown": "9.0.0",
 		"@slidev/cli": "53.5.0",
 		"@slidev/client": "53.3.1",
-		"@slidev/parser": "53.4.0",
+		"@slidev/parser": "53.5.0",
 		"@slidev/types": "53.3.1",
 		"@types/node": "26.6.2",
 		"@vitest/eslint-plugin": "1.6.27",
