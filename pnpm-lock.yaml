@@ -204,8 +204,8 @@ importers:
         specifier: 53.7.0
         version: 53.7.0(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(katex@0.16.47)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))
       '@slidev/types':
-        specifier: 53.7.0
-        version: 53.7.0(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(katex@0.16.47)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))
+        specifier: 54.0.0
+        version: 54.0.0(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(katex@0.16.47)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))
       '@types/node':
         specifier: 26.6.2
         version: 26.6.2
@@ -280,7 +280,7 @@ importers:
         version: 0.21.0(prettier@3.10.1)
       slidev2pptx:
         specifier: 0.1.0
-        version: 0.1.0(e169d9ecd9f2977fb659badfd8a55e36)
+        version: 0.1.0(61a69f7efbd4880b30c7e1c8b702ff19)
       typescript:
         specifier: 5.9.3
         version: 5.9.3
@@ -8713,12 +8713,12 @@ snapshots:
 
   sisteransi@1.0.5: {}
 
-  slidev2pptx@0.1.0(e169d9ecd9f2977fb659badfd8a55e36):
+  slidev2pptx@0.1.0(61a69f7efbd4880b30c7e1c8b702ff19):
     dependencies:
       '@slidev/cli': 54.0.0(@oxc-project/types@0.163.0)(@types/node@26.6.2)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(srvx@1.0.11)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(katex@0.16.47)(lightningcss@1.33.0)(markdown-it@15.1.1)(oxc-parser@0.162.0)(postcss@8.5.35)(pptxgenjs@4.0.1)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)
       '@slidev/client': 54.0.0(@oxc-project/types@0.163.0)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(srvx@1.0.11)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(katex@0.16.47)(lightningcss@1.33.0)(markdown-it@15.1.1)(oxc-parser@0.162.0)(pptxgenjs@4.0.1)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))
       '@slidev/parser': 53.7.0(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(katex@0.16.47)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))
-      '@slidev/types': 53.7.0(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(katex@0.16.47)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))
+      '@slidev/types': 54.0.0(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(katex@0.16.47)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))
       '@takumi-rs/core': 2.23.2(csstype@3.2.4)
       '@takumi-rs/helpers': 2.23.2
       css-tree: 3.2.1
