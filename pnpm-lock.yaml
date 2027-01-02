@@ -201,8 +201,8 @@ importers:
         specifier: 54.0.0
         version: 54.0.0(@oxc-project/types@0.163.0)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(srvx@1.0.11)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(katex@0.16.47)(lightningcss@1.33.0)(markdown-it@15.1.1)(oxc-parser@0.162.0)(pptxgenjs@4.0.1)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))
       '@slidev/parser':
-        specifier: 53.7.0
-        version: 53.7.0(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(katex@0.16.47)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))
+        specifier: 54.0.0
+        version: 54.0.0(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(katex@0.16.47)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))
       '@slidev/types':
         specifier: 53.7.0
         version: 53.7.0(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(katex@0.16.47)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))
@@ -280,7 +280,7 @@ importers:
         version: 0.21.0(prettier@3.10.1)
       slidev2pptx:
         specifier: 0.1.0
-        version: 0.1.0(e169d9ecd9f2977fb659badfd8a55e36)
+        version: 0.1.0(b7242731115c736fe064aed13507f831)
       typescript:
         specifier: 5.9.3
         version: 5.9.3
@@ -1656,10 +1656,6 @@ packages:
     peerDependenciesMeta:
       pptxgenjs:
         optional: true
-
-  '@slidev/parser@53.7.0':
-    resolution: {integrity: sha512-s5GkMSf7IkK+27MtcMs606CH8CG5cgRmwbmine9ZOSHjBqk4nVSi1rqj8dJCoNvJsyREjW0QqIiJHd7TsljZzw==}
-    engines: {node: '>=22.12.0'}
 
   '@slidev/parser@54.0.0':
     resolution: {integrity: sha512-7Op0TGaegucIXEDW7j2AwqLpPt13rYR+i+Y+O9+jdCbRfuqrxgG8hz9cgbVcU85VQMAJu+mjEvxo86thNrStFw==}
@@ -5830,47 +5826,6 @@ snapshots:
       - vite
       - webpack
 
-  '@slidev/parser@53.7.0(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(katex@0.16.47)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))':
-    dependencies:
-      '@antfu/utils': 9.3.0
-      '@slidev/types': 53.7.0(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(katex@0.16.47)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))
-      pathe: 2.0.3
-      yaml: 2.9.1
-    transitivePeerDependencies:
-      - '@devframes/agentic'
-      - '@farmfe/core'
-      - '@nuxt/kit'
-      - '@oxc-project/types'
-      - '@pinia/colada'
-      - '@rsbuild/core'
-      - '@rspack/core'
-      - '@svgr/core'
-      - '@svgx/core'
-      - '@unocss/astro'
-      - '@unocss/postcss'
-      - '@unocss/webpack'
-      - '@vitejs/plugin-vue-jsx'
-      - '@vue/compiler-sfc'
-      - '@vue/compiler-vapor'
-      - bun-types-no-globals
-      - cac
-      - crossws
-      - esbuild
-      - katex
-      - mermaid
-      - monaco-editor
-      - ocache
-      - pinia
-      - rolldown
-      - rollup
-      - srvx
-      - supports-color
-      - svelte
-      - typescript
-      - unloader
-      - vite
-      - webpack
-
   '@slidev/parser@54.0.0(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(katex@0.16.47)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@antfu/utils': 9.3.0
@@ -8713,11 +8668,11 @@ snapshots:
 
   sisteransi@1.0.5: {}
 
-  slidev2pptx@0.1.0(e169d9ecd9f2977fb659badfd8a55e36):
+  slidev2pptx@0.1.0(b7242731115c736fe064aed13507f831):
     dependencies:
       '@slidev/cli': 54.0.0(@oxc-project/types@0.163.0)(@types/node@26.6.2)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(srvx@1.0.11)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(katex@0.16.47)(lightningcss@1.33.0)(markdown-it@15.1.1)(oxc-parser@0.162.0)(postcss@8.5.35)(pptxgenjs@4.0.1)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)
       '@slidev/client': 54.0.0(@oxc-project/types@0.163.0)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(srvx@1.0.11)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(katex@0.16.47)(lightningcss@1.33.0)(markdown-it@15.1.1)(oxc-parser@0.162.0)(pptxgenjs@4.0.1)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))
-      '@slidev/parser': 53.7.0(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(katex@0.16.47)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))
+      '@slidev/parser': 54.0.0(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(katex@0.16.47)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))
       '@slidev/types': 53.7.0(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(katex@0.16.47)(rolldown@1.5.1)(srvx@1.0.11)(typescript@5.9.3)(vite@8.4.4(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1))
       '@takumi-rs/core': 2.23.2(csstype@3.2.4)
       '@takumi-rs/helpers': 2.23.2
