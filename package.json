@@ -33,7 +33,7 @@
 		"@eslint/js": "10.0.1",
 		"@eslint/markdown": "9.1.0",
 		"@slidev/cli": "54.0.0",
-		"@slidev/client": "53.7.0",
+		"@slidev/client": "54.0.0",
 		"@slidev/parser": "53.7.0",
 		"@slidev/types": "53.7.0",
 		"@types/node": "26.6.2",
